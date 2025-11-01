@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark light;
+}
+
+body {
+  @apply bg-pitch-900 text-pitch-50 antialiased;
+}
+
+a {
+  @apply text-pitch-200 transition hover:text-pitch-50;
+}
